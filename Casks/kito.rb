@@ -1,6 +1,6 @@
 cask "kito" do
-  version "0.0.1"
-  sha256 "e417c240c2b007eb4bb981a7dd5305d117eccb8dcc7a2b5a5cb7af46bbeed968"
+  version "0.0.2"
+  sha256 "618577717355719337b5e0ac0723f34fec92ee350b2ae9ab0fedd0f24412c4d0"
 
   url "https://github.com/misaka19002/kito/releases/download/v#{version}/kito-v#{version}.dmg",
       verified: "github.com/misaka19002/kito/"
